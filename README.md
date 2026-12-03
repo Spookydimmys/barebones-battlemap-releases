@@ -23,7 +23,7 @@
 
 ## What Is Barebones Battlemap?
 
-**Barebones Battlemap** *(formerly TinyVTT)* is a lightweight virtual tabletop (VTT) that runs directly on the DM's computer and hosts sessions over your **local network (Wi-Fi / LAN)** — built specifically for in-person, at-home tabletop RPG sessions.
+**Barebones Battlemap** is a lightweight virtual tabletop (VTT) that runs directly on the DM's computer and hosts sessions over your **local network (Wi-Fi / LAN)** — built specifically for in-person, at-home tabletop RPG sessions.
 
 No accounts, no subscriptions, no cloud uploads, and no heavy rule-system setup. Just drop in a map, place your tokens, and play. Players don't need to install anything: they scan a **QR code** from their **phone, tablet, or laptop** and join straight from their browser.
 
@@ -101,6 +101,7 @@ No accounts, no subscriptions, no cloud uploads, and no heavy rule-system setup.
 | `Space` + Drag | Pan canvas |
 | Scroll Wheel | Zoom toward cursor |
 | `Ctrl+C` / `Ctrl+V` | Copy / paste selected tokens |
+| `Alt+Drag` | Duplicate selected token |
 | `Delete` / `Backspace` | Delete selected items |
 | `Ctrl+S` | Save now |
 | `Ctrl+N` | Create a new map in the current campaign |
