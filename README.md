@@ -2,7 +2,7 @@
   <img src="assets/icon.png" alt="Barebones Battlemap" width="84" />
 </p>
 
-<h1 align="center">Barebones Battlemap</h1>
+<h1 align="center">Barebones Battlemap (Alpha )</h1>
 
 <p align="center">
   <strong>A lightweight, locally hosted virtual tabletop with only the essentials.</strong><br />
